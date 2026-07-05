@@ -1,0 +1,36 @@
+Folder PATH listing for volume Windows
+Volume serial number is 00000002 B224:CD66
+C:.
+|   config.php
+|   dashboard.php
+|   index.php
+|   login.php
+|   logout.php
+|   questions.php
+|   quiz.php
+|   register.php
+|   result.php
+|   structure.txt
+|   
++---admin
+|       auth.php
+|       dashboard.php
+|       login.php
+|       logout.php
+|       questions.php
+|       questions_form.php
+|       results.php
+|       
++---assets
+|   +---css
+|   |       style.css
+|   |       
+|   \---js
+|           main.js
+|           quiz.js
+|           
++---database
+|       interviewxpert.sql
+|       
+\---{assets
+    \---{css,js},database}
